@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - SRC Sports Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">SRC Sports Academy</div>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="booking.html">Book Online</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="form-section">
+    <h2>Join Our Community</h2>
+    <p style="text-align: center; color: #666; margin-bottom: 2rem;">Create your account to access exclusive content and register for sports programs</p>
+
+    <form>
+        <div>
+            <label for="name"><i class="fas fa-user" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div>
+            <label for="email"><i class="fas fa-envelope" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Email Address</label>
+            <input type="email" id="email" placeholder="your.email@example.com" required>
+        </div>
+
+        <div>
+            <label for="phone"><i class="fas fa-phone" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Phone Number</label>
+            <input type="tel" id="phone" placeholder="+233 XX XXX XXXX">
+        </div>
+
+        <div>
+            <label for="password"><i class="fas fa-lock" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Password</label>
+            <input type="password" id="password" placeholder="Enter a strong password" required>
+        </div>
+
+        <div>
+            <label for="confirm-password"><i class="fas fa-lock" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Confirm Password</label>
+            <input type="password" id="confirm-password" placeholder="Confirm your password" required>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+            <label style="display: flex; align-items: center; font-weight: 500; cursor: pointer;">
+                <input type="checkbox" id="newsletter" style="width: auto; margin: 0 0.5rem 0 0; cursor: pointer;">
+                <span style="margin: 0;">Subscribe to newsletter for updates and announcements</span>
+            </label>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+            <label for="captcha" style="font-weight: 600; color: var(--text-dark);">Security Check: What is 5 + 3?</label>
+            <input type="text" id="captcha" placeholder="Enter the answer" required>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+            <label style="display: flex; align-items: flex-start; font-weight: 500; font-size: 0.95rem;">
+                <input type="checkbox" id="terms" style="width: auto; margin: 3px 0.5rem 0 0; cursor: pointer;" required>
+                <span style="margin: 0;">I agree to the terms and conditions and privacy policy</span>
+            </label>
+        </div>
+
+        <button type="submit"><i class="fas fa-user-plus" style="margin-right: 0.5rem;"></i>Create Account</button>
+
+        <p style="text-align: center; color: #666; margin-top: 1.5rem; font-size: 0.95rem;">
+            Already have an account? <a href="#" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Sign in here</a>
+        </p>
+    </form>
+</section>
+
+<footer>
+    <div class="social-icons">
+        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>&copy; 2026 SRC Sports Academy. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

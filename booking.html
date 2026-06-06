@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Training Session - SRC Sports Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">SRC Sports Academy</div>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="booking.html">Book Online</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="form-section">
+    <h2>Book Your Training Session</h2>
+    <p style="text-align: center; color: #666; margin-bottom: 2rem;">Reserve your spot and start your sports journey with us today</p>
+
+    <form aria-label="Booking Form">
+        <div>
+            <label for="fullname"><i class="fas fa-user" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Full Name</label>
+            <input type="text" id="fullname" placeholder="Enter your full name" required>
+        </div>
+
+        <div>
+            <label for="email"><i class="fas fa-envelope" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Email Address</label>
+            <input type="email" id="email" placeholder="your.email@example.com" required>
+        </div>
+
+        <div>
+            <label for="phone"><i class="fas fa-phone" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Phone Number</label>
+            <input type="tel" id="phone" placeholder="+233 XX XXX XXXX" required>
+        </div>
+
+        <div>
+            <label for="sport"><i class="fas fa-dumbbell" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Select Sport</label>
+            <select id="sport" required>
+                <option value="">-- Choose a sport --</option>
+                <option value="football">Football</option>
+                <option value="rugby">Rugby</option>
+                <option value="volleyball">Volleyball</option>
+                <option value="taekwondo">Taekwondo</option>
+                <option value="judo">Judo</option>
+                <option value="wrestling">Wrestling</option>
+                <option value="gymnastics">Gymnastics</option>
+                <option value="ballet">Ballet</option>
+                <option value="table-tennis">Table Tennis</option>
+                <option value="handball">Handball</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="date"><i class="fas fa-calendar-alt" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Preferred Date</label>
+            <input type="date" id="date" required>
+        </div>
+
+        <div>
+            <label for="time"><i class="fas fa-clock" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Preferred Time</label>
+            <input type="time" id="time" required>
+        </div>
+
+        <div>
+            <label for="message"><i class="fas fa-comment" style="color: var(--primary-color); margin-right: 0.5rem;"></i>Additional Information</label>
+            <textarea id="message" placeholder="Tell us about your experience level or any special requirements..." style="height: 120px;"></textarea>
+        </div>
+
+        <button type="submit"><i class="fas fa-check-circle" style="margin-right: 0.5rem;"></i>Confirm Booking</button>
+    </form>
+</section>
+
+<footer>
+    <div class="social-icons">
+        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>&copy; 2026 SRC Sports Academy. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
